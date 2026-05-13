@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>To-Do List</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+  <h1>Minhas Tarefas</h1>
+  <div class="row"><input id="inp" placeholder="Nova tarefa..."><button onclick="add()">Adicionar</button></div>
+  <div class="filters">
+    <button onclick="filter('all')" class="active" id="f-all">Todas</button>
+    <button onclick="filter('active')" id="f-active">Pendentes</button>
+    <button onclick="filter('done')" id="f-done">Concluídas</button>
+  </div>
+  <ul id="list"></ul>
+  <div class="footer"><span id="left"></span><button onclick="clearDone()">Limpar concluídas</button></div>
+</div>
+<script src="app.js"></script></body></html>
